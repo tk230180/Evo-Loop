@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 85f88addf8e58de45a3210c8386c04b5, type: 3}
+  m_Name: Fire Slash X Recipe
+  m_EditorClassIdentifier: 
+  ingredients:
+  - {fileID: 11400000, guid: 14f24fcf887ad8b4dbb75baa2e3eb20c, type: 2}
+  - {fileID: 11400000, guid: 2b5a5081ef5a72246bd39ccecb6b1d37, type: 2}
+  result: {fileID: 11400000, guid: 487a1d174218c5144ade41e78ef5e7a0, type: 2}
